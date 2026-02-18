@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-schumann_drinking_song" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF2E6"/>
+      <stop offset="100%" style="stop-color:#FFE5CC"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-schumann_drinking_song)"/>
+  <circle cx="57.5" cy="16.3" r="29.9" fill="#FFE5CC" opacity="0.42"/><rect x="39.6" y="79.7" width="16.8" height="16.8" rx="3.4" fill="#FFE5CC" opacity="0.61" transform="rotate(214 48.0 88.0)"/><circle cx="10.4" cy="76.8" r="27.2" fill="#FFE5CC" opacity="0.34"/><rect x="51.3" y="79.0" width="8.8" height="8.8" rx="1.8" fill="#FFCC99" opacity="0.54" transform="rotate(120 55.7 83.4)"/><circle cx="83.3" cy="10.8" r="25.7" fill="#FFCC99" opacity="0.71"/><rect x="71.6" y="38.8" width="29.4" height="29.4" rx="5.9" fill="#FFCC99" opacity="0.42" transform="rotate(355 86.3 53.5)"/>
+</svg>

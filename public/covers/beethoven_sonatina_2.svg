@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-beethoven_sonatina_2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FBE9E7"/>
+      <stop offset="100%" style="stop-color:#FFCCBC"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-beethoven_sonatina_2)"/>
+  <ellipse cx="74.9" cy="43.3" rx="19.6" ry="19.5" fill="#FF8A65" opacity="0.35" transform="rotate(194 74.9 43.3)"/><ellipse cx="38.7" cy="31.4" rx="43.9" ry="14.8" fill="#FF8A65" opacity="0.62" transform="rotate(238 38.7 31.4)"/><rect x="88.9" y="66.8" width="25.8" height="25.8" rx="5.2" fill="#FFCCBC" opacity="0.46" transform="rotate(194 101.8 79.7)"/><rect x="69.0" y="13.0" width="32.8" height="32.8" rx="6.6" fill="#FFCCBC" opacity="0.68" transform="rotate(300 85.4 29.4)"/>
+</svg>

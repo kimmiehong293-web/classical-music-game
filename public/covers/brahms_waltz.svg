@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-brahms_waltz" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE6F0"/>
+      <stop offset="100%" style="stop-color:#FFB8D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-brahms_waltz)"/>
+  <circle cx="61.21677675288002" cy="40.99321499358378" r="34.53805459598553" fill="#FFB8D4" opacity="0.5396952546878231"/><circle cx="41.111361436601086" cy="62.8919461125667" r="37.29308794875446" fill="#FF8AB8" opacity="0.7152974458830292"/><circle cx="66.73410585416462" cy="74.70019034511705" r="25.467029423105128" fill="#FFB8D4" opacity="0.7469520518522118"/><circle cx="76.63123484123956" cy="38.15614022849904" r="28.720465272856707" fill="#FFE6F0" opacity="0.5561559371744048"/><circle cx="65.03522341276559" cy="20.858576013647387" r="15.113477588759666" fill="#FFB8D4" opacity="0.5848643802059418"/><circle cx="52.51055122545635" cy="21.409017897101144" r="23.392580892807032" fill="#FFB8D4" opacity="0.4842239897563212"/><circle cx="68.19877066795675" cy="77.34141624301111" r="15.903511609677537" fill="#FFE6F0" opacity="0.5406103820083443"/>
+</svg>

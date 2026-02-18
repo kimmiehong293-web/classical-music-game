@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-chopin_prelude_e_minor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F5F5"/>
+      <stop offset="100%" style="stop-color:#E0E0E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-chopin_prelude_e_minor)"/>
+  <circle cx="53.437242798353914" cy="36.70096021947874" r="15.475630144032921" fill="#CCCCCC" opacity="0.5165016289437585"/><ellipse cx="67.94993141289439" cy="59.21776406035665" rx="13.374228395061728" ry="8.916152263374485" fill="#CCCCCC" opacity="0.3350865912208505" transform="rotate(321.15277777777777 67.94993141289439 59.21776406035665)"/><rect x="17.222457990397807" y="44.395640432098766" width="42.53793724279835" height="42.53793724279835" rx="8.50758744855967" fill="#B8B8B8" opacity="0.40971579218106996" transform="rotate(52.01543209876543 38.49142661179698 65.66460905349794)"/><circle cx="80.37037037037037" cy="61.72050754458162" r="13.00244341563786" fill="#F5F5F5" opacity="0.7203275034293553"/><circle cx="21.487997256515776" cy="76.7681755829904" r="20.195023148148145" fill="#B8B8B8" opacity="0.7283414780521262"/><ellipse cx="60.1159122085048" cy="75.0051440329218" rx="20.578189300411523" ry="13.718792866941016" fill="#CCCCCC" opacity="0.32110339506172836" transform="rotate(279.6033950617284 60.1159122085048 75.0051440329218)"/>
+</svg>

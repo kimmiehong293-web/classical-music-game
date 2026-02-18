@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-khachaturian_sabre" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F5F5"/>
+      <stop offset="100%" style="stop-color:#E0E0E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-khachaturian_sabre)"/>
+  <circle cx="33.33928741916925" cy="47.16958316151884" r="35.846109446601645" fill="#E0E0E0" opacity="0.6579705786145866"/><circle cx="62.757231732957756" cy="58.05261153279141" r="25.837952732200968" fill="#CCCCCC" opacity="0.4646551498351335"/><circle cx="27.48784572643384" cy="68.0245302558076" r="26.957897727901646" fill="#CCCCCC" opacity="0.4550259502440135"/><circle cx="75.41634996190314" cy="39.43968259865907" r="23.471810541241922" fill="#CCCCCC" opacity="0.6488947046294715"/><circle cx="72.53034070929874" cy="38.70144979923303" r="29.278099661106957" fill="#F5F5F5" opacity="0.6491668784142922"/><circle cx="45.384904079396115" cy="38.46840912350714" r="38.94613469432777" fill="#CCCCCC" opacity="0.44965211319728177"/><circle cx="76.11718647161865" cy="65.4324593053523" r="37.35197660433958" fill="#F5F5F5" opacity="0.7180330853815313"/>
+</svg>

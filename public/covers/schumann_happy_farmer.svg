@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-schumann_happy_farmer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF9E6"/>
+      <stop offset="100%" style="stop-color:#FFEB99"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-schumann_happy_farmer)"/>
+  <circle cx="20.52400548696845" cy="70.6807270233196" r="9.065200617283951" fill="#FFDD4D" opacity="0.5108967764060357"/><ellipse cx="43.28772290809328" cy="36.016460905349795" rx="21.751607510288068" ry="14.501071673525379" fill="#FFF9E6" opacity="0.5785815329218107" transform="rotate(138.5987654320988 43.28772290809328 36.016460905349795)"/><circle cx="44.05555555555556" cy="57.62791495198903" r="15.776748971193417" fill="#FFEB99" opacity="0.7989154663923183"/><ellipse cx="10.728737997256516" cy="84.89780521262003" rx="7.76099537037037" ry="5.173996913580247" fill="#FFF9E6" opacity="0.633318329903978" transform="rotate(215.60185185185185 10.728737997256516 84.89780521262003)"/><rect x="41.14304698216735" y="61.587834362139915" width="40.871656378600825" height="40.871656378600825" rx="8.174331275720165" fill="#FFEB99" opacity="0.4691358024691358" transform="rotate(171.18672839506175 61.578875171467764 82.02366255144032)"/><circle cx="36.359053497942384" cy="72.46227709190671" r="10.977173353909464" fill="#FFEB99" opacity="0.3974172668038409"/>
+</svg>

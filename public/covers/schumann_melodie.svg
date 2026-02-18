@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-schumann_melodie" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE5CC"/>
+      <stop offset="100%" style="stop-color:#FFCC99"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-schumann_melodie)"/>
+  <ellipse cx="74.1" cy="13.0" rx="24.4" ry="16.3" fill="#FFCC99" opacity="0.57" transform="rotate(198 74.1 13.0)"/><rect x="1.2" y="16.1" width="28.6" height="28.6" rx="5.7" fill="#FF9933" opacity="0.33" transform="rotate(349 15.5 30.4)"/><ellipse cx="82.1" cy="88.2" rx="47.2" ry="31.5" fill="#FFCC99" opacity="0.50" transform="rotate(280 82.1 88.2)"/><circle cx="27.7" cy="35.9" r="17.9" fill="#FF9933" opacity="0.70"/><circle cx="68.9" cy="89.9" r="21.3" fill="#FFB366" opacity="0.68"/>
+</svg>

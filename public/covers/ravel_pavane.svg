@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-ravel_pavane" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF5E6"/>
+      <stop offset="100%" style="stop-color:#FFE4B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-ravel_pavane)"/>
+  <ellipse cx="61.427297668038406" cy="32.201303155006855" rx="13.354938271604938" ry="8.90329218106996" fill="#FFD38A" opacity="0.44864111796982165" transform="rotate(84.02314814814815 61.427297668038406 32.201303155006855)"/><circle cx="48.512002743484224" cy="67.04320987654322" r="10.462641460905349" fill="#FFF5E6" opacity="0.4229616769547325"/><circle cx="29.897119341563787" cy="50.012688614540465" r="10.297968106995885" fill="#FFF5E6" opacity="0.5406721536351166"/><circle cx="82.37277091906722" cy="46.048010973936904" r="11.14795524691358" fill="#FFF5E6" opacity="0.4854145233196159"/><ellipse cx="39.76611796982168" cy="81.56893004115227" rx="22.410751028806587" ry="14.940500685871058" fill="#FFC25C" opacity="0.533423353909465" transform="rotate(126.91820987654322 39.76611796982168 81.56893004115227)"/><circle cx="44.05246913580247" cy="28.921124828532236" r="7.928948045267489" fill="#FFF5E6" opacity="0.33130358367626883"/>
+</svg>

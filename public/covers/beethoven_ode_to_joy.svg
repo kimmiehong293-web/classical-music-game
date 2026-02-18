@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-beethoven_ode_to_joy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF0E6"/>
+      <stop offset="100%" style="stop-color:#FFD4B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-beethoven_ode_to_joy)"/>
+  <ellipse cx="50.773662551440324" cy="62.741083676268865" rx="7.823431069958848" ry="5.215620713305898" fill="#FF9C5C" opacity="0.46744684499314126" transform="rotate(20.71141975308642 50.773662551440324 62.741083676268865)"/><circle cx="46.21227709190672" cy="37.29492455418381" r="16.312307098765434" fill="#FFD4B8" opacity="0.444596622085048"/><ellipse cx="35.45747599451303" cy="86.88991769547326" rx="16.88065843621399" ry="11.253772290809328" fill="#FF9C5C" opacity="0.7472350823045267" transform="rotate(244.195987654321 35.45747599451303 86.88991769547326)"/><circle cx="27.151234567901234" cy="30.53840877914952" r="8.37107767489712" fill="#FFD4B8" opacity="0.6886338305898492"/><ellipse cx="62.528120713305896" cy="30.95644718792867" rx="17.403935185185183" ry="11.602623456790122" fill="#FFD4B8" opacity="0.5635459533607682" transform="rotate(249.53240740740742 62.528120713305896 30.95644718792867)"/><circle cx="73.19307270233196" cy="25.674897119341566" r="16.71071244855967" fill="#FFD4B8" opacity="0.592650462962963"/>
+</svg>

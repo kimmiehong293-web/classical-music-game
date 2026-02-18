@@ -1,0 +1,2109 @@
+{
+  "version": "1.0",
+  "generated": "2026-02-08T01:32:24.044Z",
+  "totalPieces": 100,
+  "audioSource": "archive.org",
+  "musopenStatus": "inaccessible (403)",
+  "pieces": [
+    {
+      "id": "beethoven_fur_elise",
+      "composer": {
+        "en": "Ludwig van Beethoven",
+        "zh": "贝多芬"
+      },
+      "title": {
+        "en": "Für Elise",
+        "zh": "致爱丽丝"
+      },
+      "audioSrc": "/audio/beethoven_fur_elise.mp3",
+      "moodTags": [
+        "gentle",
+        "beautiful",
+        "flowing"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "beethoven_minuet_g",
+      "composer": {
+        "en": "Ludwig van Beethoven",
+        "zh": "贝多芬"
+      },
+      "title": {
+        "en": "Minuet in G Major",
+        "zh": "G大调小步舞曲"
+      },
+      "audioSrc": "/audio/beethoven_minuet_g.mp3",
+      "moodTags": [
+        "graceful",
+        "elegant",
+        "dancing"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "beethoven_moonlight_1",
+      "composer": {
+        "en": "Ludwig van Beethoven",
+        "zh": "贝多芬"
+      },
+      "title": {
+        "en": "Moonlight Sonata",
+        "zh": "月光奏鸣曲"
+      },
+      "audioSrc": "/audio/beethoven_moonlight_1.mp3",
+      "moodTags": [
+        "dreamy",
+        "calm",
+        "mysterious"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "beethoven_pathetique",
+      "composer": {
+        "en": "Ludwig van Beethoven",
+        "zh": "贝多芬"
+      },
+      "title": {
+        "en": "Pathétique Sonata",
+        "zh": "悲怆奏鸣曲"
+      },
+      "audioSrc": "/audio/beethoven_pathetique.mp3",
+      "moodTags": [
+        "dramatic",
+        "emotional",
+        "powerful"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "beethoven_5th",
+      "composer": {
+        "en": "Ludwig van Beethoven",
+        "zh": "贝多芬"
+      },
+      "title": {
+        "en": "Symphony No. 5",
+        "zh": "第五交响曲"
+      },
+      "audioSrc": "/audio/beethoven_5th.mp3",
+      "moodTags": [
+        "powerful",
+        "famous",
+        "dramatic"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "beethoven_ode_to_joy",
+      "composer": {
+        "en": "Ludwig van Beethoven",
+        "zh": "贝多芬"
+      },
+      "title": {
+        "en": "Ode to Joy",
+        "zh": "欢乐颂"
+      },
+      "audioSrc": "/audio/beethoven_ode_to_joy.mp3",
+      "moodTags": [
+        "joyful",
+        "uplifting",
+        "triumphant"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "bach_prelude_c_major",
+      "composer": {
+        "en": "Johann Sebastian Bach",
+        "zh": "巴赫"
+      },
+      "title": {
+        "en": "Prelude in C Major",
+        "zh": "C大调前奏曲"
+      },
+      "audioSrc": "/audio/bach_prelude_c_major.mp3",
+      "moodTags": [
+        "peaceful",
+        "flowing",
+        "calm"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "bach_invention_1",
+      "composer": {
+        "en": "Johann Sebastian Bach",
+        "zh": "巴赫"
+      },
+      "title": {
+        "en": "Invention No. 1",
+        "zh": "二部创意曲第一首"
+      },
+      "audioSrc": "/audio/bach_invention_1.mp3",
+      "moodTags": [
+        "bright",
+        "cheerful",
+        "conversational"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "bach_minuet_g_major",
+      "composer": {
+        "en": "Johann Sebastian Bach",
+        "zh": "巴赫"
+      },
+      "title": {
+        "en": "Minuet in G Major",
+        "zh": "G大调小步舞曲"
+      },
+      "audioSrc": "/audio/bach_minuet_g_major.mp3",
+      "moodTags": [
+        "graceful",
+        "elegant",
+        "classic"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "bach_musette",
+      "composer": {
+        "en": "Johann Sebastian Bach",
+        "zh": "巴赫"
+      },
+      "title": {
+        "en": "Musette in D Major",
+        "zh": "D大调缪塞特舞曲"
+      },
+      "audioSrc": "/audio/bach_musette.mp3",
+      "moodTags": [
+        "cheerful",
+        "country",
+        "bright"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "bach_air_on_g",
+      "composer": {
+        "en": "Johann Sebastian Bach",
+        "zh": "巴赫"
+      },
+      "title": {
+        "en": "Air on the G String",
+        "zh": "G弦上的咏叹调"
+      },
+      "audioSrc": "/audio/bach_air_on_g.mp3",
+      "moodTags": [
+        "peaceful",
+        "beautiful",
+        "serene"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "bach_toccata_fugue",
+      "composer": {
+        "en": "Johann Sebastian Bach",
+        "zh": "巴赫"
+      },
+      "title": {
+        "en": "Toccata and Fugue",
+        "zh": "D小调托卡塔与赋格"
+      },
+      "audioSrc": "/audio/bach_toccata_fugue.mp3",
+      "moodTags": [
+        "dramatic",
+        "powerful",
+        "exciting"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "bach_cello_suite_1",
+      "composer": {
+        "en": "Johann Sebastian Bach",
+        "zh": "巴赫"
+      },
+      "title": {
+        "en": "Cello Suite No. 1",
+        "zh": "大提琴组曲第一号"
+      },
+      "audioSrc": "/audio/bach_cello_suite_1.mp3",
+      "moodTags": [
+        "warm",
+        "flowing",
+        "elegant"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "bach_bouree",
+      "composer": {
+        "en": "Johann Sebastian Bach",
+        "zh": "巴赫"
+      },
+      "title": {
+        "en": "Bourrée in E Minor",
+        "zh": "E小调布雷舞曲"
+      },
+      "audioSrc": "/audio/bach_bouree.mp3",
+      "moodTags": [
+        "lively",
+        "dancing",
+        "fun"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "bach_jesu_joy",
+      "composer": {
+        "en": "Johann Sebastian Bach",
+        "zh": "巴赫"
+      },
+      "title": {
+        "en": "Jesu, Joy of Man's Desiring",
+        "zh": "耶稣，人类渴望的喜悦"
+      },
+      "audioSrc": "/audio/bach_jesu_joy.mp3",
+      "moodTags": [
+        "peaceful",
+        "joyful",
+        "uplifting"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "mozart_sonata_c_andante",
+      "composer": {
+        "en": "Wolfgang Amadeus Mozart",
+        "zh": "莫扎特"
+      },
+      "title": {
+        "en": "Sonata in C (Andante)",
+        "zh": "C大调奏鸣曲（行板）"
+      },
+      "audioSrc": "/audio/mozart_sonata_c_andante.mp3",
+      "moodTags": [
+        "gentle",
+        "flowing",
+        "peaceful"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "mozart_turkish_march",
+      "composer": {
+        "en": "Wolfgang Amadeus Mozart",
+        "zh": "莫扎特"
+      },
+      "title": {
+        "en": "Turkish March",
+        "zh": "土耳其进行曲"
+      },
+      "audioSrc": "/audio/mozart_turkish_march.mp3",
+      "moodTags": [
+        "exciting",
+        "famous",
+        "marching"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "mozart_sonata_k545_1",
+      "composer": {
+        "en": "Wolfgang Amadeus Mozart",
+        "zh": "莫扎特"
+      },
+      "title": {
+        "en": "Sonata K.545 (Allegro)",
+        "zh": "K.545奏鸣曲（快板）"
+      },
+      "audioSrc": "/audio/mozart_sonata_k545_1.mp3",
+      "moodTags": [
+        "bright",
+        "cheerful",
+        "elegant"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "mozart_twinkle_theme",
+      "composer": {
+        "en": "Wolfgang Amadeus Mozart",
+        "zh": "莫扎特"
+      },
+      "title": {
+        "en": "Twinkle Twinkle Variations",
+        "zh": "小星星变奏曲"
+      },
+      "audioSrc": "/audio/mozart_twinkle_theme.mp3",
+      "moodTags": [
+        "familiar",
+        "sweet",
+        "gentle"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "mozart_eine_kleine",
+      "composer": {
+        "en": "Wolfgang Amadeus Mozart",
+        "zh": "莫扎特"
+      },
+      "title": {
+        "en": "Eine kleine Nachtmusik",
+        "zh": "小夜曲"
+      },
+      "audioSrc": "/audio/mozart_eine_kleine.mp3",
+      "moodTags": [
+        "elegant",
+        "famous",
+        "joyful"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "chopin_prelude_e_minor",
+      "composer": {
+        "en": "Frédéric Chopin",
+        "zh": "肖邦"
+      },
+      "title": {
+        "en": "Prelude in E Minor",
+        "zh": "E小调前奏曲"
+      },
+      "audioSrc": "/audio/chopin_prelude_e_minor.mp3",
+      "moodTags": [
+        "touching",
+        "beautiful",
+        "gentle"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "chopin_nocturne_op9_no2",
+      "composer": {
+        "en": "Frédéric Chopin",
+        "zh": "肖邦"
+      },
+      "title": {
+        "en": "Nocturne Op.9 No.2",
+        "zh": "降E大调夜曲"
+      },
+      "audioSrc": "/audio/chopin_nocturne_op9_no2.mp3",
+      "moodTags": [
+        "beautiful",
+        "peaceful",
+        "romantic"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "chopin_waltz_a_minor",
+      "composer": {
+        "en": "Frédéric Chopin",
+        "zh": "肖邦"
+      },
+      "title": {
+        "en": "Waltz in A Minor",
+        "zh": "A小调圆舞曲"
+      },
+      "audioSrc": "/audio/chopin_waltz_a_minor.mp3",
+      "moodTags": [
+        "gentle",
+        "swirling",
+        "graceful"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "chopin_prelude_c_minor",
+      "composer": {
+        "en": "Frédéric Chopin",
+        "zh": "肖邦"
+      },
+      "title": {
+        "en": "Prelude in C Minor",
+        "zh": "C小调前奏曲"
+      },
+      "audioSrc": "/audio/chopin_prelude_c_minor.mp3",
+      "moodTags": [
+        "dramatic",
+        "powerful",
+        "expressive"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "chopin_raindrop_prelude",
+      "composer": {
+        "en": "Frédéric Chopin",
+        "zh": "肖邦"
+      },
+      "title": {
+        "en": "Raindrop Prelude",
+        "zh": "雨滴前奏曲"
+      },
+      "audioSrc": "/audio/chopin_raindrop_prelude.mp3",
+      "moodTags": [
+        "gentle",
+        "rainy",
+        "peaceful"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "chopin_minute_waltz",
+      "composer": {
+        "en": "Frédéric Chopin",
+        "zh": "肖邦"
+      },
+      "title": {
+        "en": "Minute Waltz",
+        "zh": "小狗圆舞曲"
+      },
+      "audioSrc": "/audio/chopin_minute_waltz.mp3",
+      "moodTags": [
+        "playful",
+        "fast",
+        "spinning"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "debussy_clair_de_lune",
+      "composer": {
+        "en": "Claude Debussy",
+        "zh": "德彪西"
+      },
+      "title": {
+        "en": "Clair de Lune",
+        "zh": "月光"
+      },
+      "audioSrc": "/audio/debussy_clair_de_lune.mp3",
+      "moodTags": [
+        "dreamy",
+        "beautiful",
+        "calm"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "debussy_arabesque_1",
+      "composer": {
+        "en": "Claude Debussy",
+        "zh": "德彪西"
+      },
+      "title": {
+        "en": "Arabesque No. 1",
+        "zh": "阿拉伯风格曲第一首"
+      },
+      "audioSrc": "/audio/debussy_arabesque_1.mp3",
+      "moodTags": [
+        "flowing",
+        "magical",
+        "gentle"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "debussy_reverie",
+      "composer": {
+        "en": "Claude Debussy",
+        "zh": "德彪西"
+      },
+      "title": {
+        "en": "Reverie",
+        "zh": "梦幻曲"
+      },
+      "audioSrc": "/audio/debussy_reverie.mp3",
+      "moodTags": [
+        "dreamy",
+        "relaxing",
+        "gentle"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "debussy_girl_flaxen_hair",
+      "composer": {
+        "en": "Claude Debussy",
+        "zh": "德彪西"
+      },
+      "title": {
+        "en": "Girl with the Flaxen Hair",
+        "zh": "亚麻色头发的少女"
+      },
+      "audioSrc": "/audio/debussy_girl_flaxen_hair.mp3",
+      "moodTags": [
+        "gentle",
+        "pretty",
+        "dreamy"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "debussy_arabesque_2",
+      "composer": {
+        "en": "Claude Debussy",
+        "zh": "德彪西"
+      },
+      "title": {
+        "en": "Arabesque No. 2",
+        "zh": "阿拉伯风格曲第二首"
+      },
+      "audioSrc": "/audio/debussy_arabesque_2.mp3",
+      "moodTags": [
+        "playful",
+        "sparkling",
+        "light"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "burgmuller_frankness",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "Frankness",
+        "zh": "坦诚"
+      },
+      "audioSrc": "/audio/burgmuller_frankness.mp3",
+      "moodTags": [
+        "bright",
+        "honest",
+        "cheerful"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "schumann_traumerei",
+      "composer": {
+        "en": "Robert Schumann",
+        "zh": "舒曼"
+      },
+      "title": {
+        "en": "Dreaming (Träumerei)",
+        "zh": "梦幻曲"
+      },
+      "audioSrc": "/audio/schumann_traumerei.mp3",
+      "moodTags": [
+        "dreamy",
+        "calm",
+        "beautiful"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "schumann_happy_farmer",
+      "composer": {
+        "en": "Robert Schumann",
+        "zh": "舒曼"
+      },
+      "title": {
+        "en": "The Happy Farmer",
+        "zh": "快乐的农夫"
+      },
+      "audioSrc": "/audio/schumann_happy_farmer.mp3",
+      "moodTags": [
+        "cheerful",
+        "happy",
+        "bouncy"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "schumann_melody",
+      "composer": {
+        "en": "Robert Schumann",
+        "zh": "舒曼"
+      },
+      "title": {
+        "en": "Melody",
+        "zh": "旋律"
+      },
+      "audioSrc": "/audio/schumann_melody.mp3",
+      "moodTags": [
+        "sweet",
+        "simple",
+        "singing"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "schumann_soldiers_march",
+      "composer": {
+        "en": "Robert Schumann",
+        "zh": "舒曼"
+      },
+      "title": {
+        "en": "Soldier's March",
+        "zh": "士兵进行曲"
+      },
+      "audioSrc": "/audio/schumann_soldiers_march.mp3",
+      "moodTags": [
+        "marching",
+        "playful",
+        "bold"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "schumann_humming_song",
+      "composer": {
+        "en": "Robert Schumann",
+        "zh": "舒曼"
+      },
+      "title": {
+        "en": "Humming Song",
+        "zh": "哼唱曲"
+      },
+      "audioSrc": "/audio/schumann_humming_song.mp3",
+      "moodTags": [
+        "gentle",
+        "sweet",
+        "calm"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "schumann_first_loss",
+      "composer": {
+        "en": "Robert Schumann",
+        "zh": "舒曼"
+      },
+      "title": {
+        "en": "First Loss",
+        "zh": "初次的悲伤"
+      },
+      "audioSrc": "/audio/schumann_first_loss.mp3",
+      "moodTags": [
+        "gentle",
+        "thoughtful",
+        "tender"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "schumann_wild_rider",
+      "composer": {
+        "en": "Robert Schumann",
+        "zh": "舒曼"
+      },
+      "title": {
+        "en": "The Wild Rider",
+        "zh": "骑士"
+      },
+      "audioSrc": "/audio/schumann_wild_rider.mp3",
+      "moodTags": [
+        "energetic",
+        "playful",
+        "exciting"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "schumann_sicilienne",
+      "composer": {
+        "en": "Robert Schumann",
+        "zh": "舒曼"
+      },
+      "title": {
+        "en": "Sicilienne",
+        "zh": "西西里舞曲"
+      },
+      "audioSrc": "/audio/schumann_sicilienne.mp3",
+      "moodTags": [
+        "gentle",
+        "flowing",
+        "graceful"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "burgmuller_childrens_party",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "Children's Party",
+        "zh": "儿童聚会"
+      },
+      "audioSrc": "/audio/burgmuller_childrens_party.mp3",
+      "moodTags": [
+        "playful",
+        "fun",
+        "festive"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "schumann_kinderszenen_1",
+      "composer": {
+        "en": "Robert Schumann",
+        "zh": "舒曼"
+      },
+      "title": {
+        "en": "Of Foreign Lands",
+        "zh": "异国他乡"
+      },
+      "audioSrc": "/audio/schumann_kinderszenen_1.mp3",
+      "moodTags": [
+        "dreamy",
+        "curious",
+        "gentle"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "grieg_morning_mood",
+      "composer": {
+        "en": "Edvard Grieg",
+        "zh": "格里格"
+      },
+      "title": {
+        "en": "Morning Mood",
+        "zh": "晨曲"
+      },
+      "audioSrc": "/audio/grieg_morning_mood.mp3",
+      "moodTags": [
+        "peaceful",
+        "gentle",
+        "morning"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "grieg_butterfly",
+      "composer": {
+        "en": "Edvard Grieg",
+        "zh": "格里格"
+      },
+      "title": {
+        "en": "Butterfly",
+        "zh": "蝴蝶"
+      },
+      "audioSrc": "/audio/grieg_butterfly.mp3",
+      "moodTags": [
+        "light",
+        "delicate",
+        "playful"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "grieg_fairy_dance",
+      "composer": {
+        "en": "Edvard Grieg",
+        "zh": "格里格"
+      },
+      "title": {
+        "en": "Fairy Dance",
+        "zh": "精灵之舞"
+      },
+      "audioSrc": "/audio/grieg_fairy_dance.mp3",
+      "moodTags": [
+        "magical",
+        "light",
+        "dancing"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "grieg_waltz_a_minor",
+      "composer": {
+        "en": "Edvard Grieg",
+        "zh": "格里格"
+      },
+      "title": {
+        "en": "Waltz in A Minor",
+        "zh": "A小调圆舞曲"
+      },
+      "audioSrc": "/audio/grieg_waltz_a_minor.mp3",
+      "moodTags": [
+        "dancing",
+        "gentle",
+        "graceful"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "grieg_little_bird",
+      "composer": {
+        "en": "Edvard Grieg",
+        "zh": "格里格"
+      },
+      "title": {
+        "en": "Little Bird",
+        "zh": "小鸟"
+      },
+      "audioSrc": "/audio/grieg_little_bird.mp3",
+      "moodTags": [
+        "chirpy",
+        "light",
+        "nature"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "satie_gymnopedie_1",
+      "composer": {
+        "en": "Erik Satie",
+        "zh": "萨蒂"
+      },
+      "title": {
+        "en": "Gymnopédie No. 1",
+        "zh": "第一号吉诺佩迪"
+      },
+      "audioSrc": "/audio/satie_gymnopedie_1.mp3",
+      "moodTags": [
+        "calm",
+        "dreamy",
+        "peaceful"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "satie_gymnopedie_2",
+      "composer": {
+        "en": "Erik Satie",
+        "zh": "萨蒂"
+      },
+      "title": {
+        "en": "Gymnopédie No. 2",
+        "zh": "第二号吉诺佩迪"
+      },
+      "audioSrc": "/audio/satie_gymnopedie_2.mp3",
+      "moodTags": [
+        "gentle",
+        "peaceful",
+        "slow"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "satie_gymnopedie_3",
+      "composer": {
+        "en": "Erik Satie",
+        "zh": "萨蒂"
+      },
+      "title": {
+        "en": "Gymnopédie No. 3",
+        "zh": "第三号吉诺佩迪"
+      },
+      "audioSrc": "/audio/satie_gymnopedie_3.mp3",
+      "moodTags": [
+        "soft",
+        "gentle",
+        "calm"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "satie_gnossienne_1",
+      "composer": {
+        "en": "Erik Satie",
+        "zh": "萨蒂"
+      },
+      "title": {
+        "en": "Gnossienne No. 1",
+        "zh": "第一号玄秘曲"
+      },
+      "audioSrc": "/audio/satie_gnossienne_1.mp3",
+      "moodTags": [
+        "mysterious",
+        "magical",
+        "gentle"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "tchaikovsky_waltz",
+      "composer": {
+        "en": "Pyotr Tchaikovsky",
+        "zh": "柴可夫斯基"
+      },
+      "title": {
+        "en": "Waltz of the Flowers",
+        "zh": "花之圆舞曲"
+      },
+      "audioSrc": "/audio/tchaikovsky_waltz.mp3",
+      "moodTags": [
+        "dancing",
+        "graceful",
+        "magical"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "burgmuller_gracefulness",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "Gracefulness",
+        "zh": "优雅"
+      },
+      "audioSrc": "/audio/burgmuller_gracefulness.mp3",
+      "moodTags": [
+        "graceful",
+        "elegant",
+        "flowing"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "tchaikovsky_swan_lake",
+      "composer": {
+        "en": "Pyotr Tchaikovsky",
+        "zh": "柴可夫斯基"
+      },
+      "title": {
+        "en": "Swan Lake Theme",
+        "zh": "天鹅湖"
+      },
+      "audioSrc": "/audio/tchaikovsky_swan_lake.mp3",
+      "moodTags": [
+        "beautiful",
+        "graceful",
+        "romantic"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "tchaikovsky_march_toy_soldiers",
+      "composer": {
+        "en": "Pyotr Tchaikovsky",
+        "zh": "柴可夫斯基"
+      },
+      "title": {
+        "en": "March of the Toy Soldiers",
+        "zh": "玩具兵进行曲"
+      },
+      "audioSrc": "/audio/tchaikovsky_march_toy_soldiers.mp3",
+      "moodTags": [
+        "marching",
+        "playful",
+        "exciting"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "tchaikovsky_dance_mirlitons",
+      "composer": {
+        "en": "Pyotr Tchaikovsky",
+        "zh": "柴可夫斯基"
+      },
+      "title": {
+        "en": "Dance of the Reed Flutes",
+        "zh": "芦笛之舞"
+      },
+      "audioSrc": "/audio/tchaikovsky_dance_mirlitons.mp3",
+      "moodTags": [
+        "playful",
+        "light",
+        "dancing"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "ravel_pavane",
+      "composer": {
+        "en": "Maurice Ravel",
+        "zh": "拉威尔"
+      },
+      "title": {
+        "en": "Pavane for a Dead Princess",
+        "zh": "悼念公主的帕凡舞曲"
+      },
+      "audioSrc": "/audio/ravel_pavane.mp3",
+      "moodTags": [
+        "gentle",
+        "elegant",
+        "nostalgic"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "burgmuller_chase",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "The Chase",
+        "zh": "追逐"
+      },
+      "audioSrc": "/audio/burgmuller_chase.mp3",
+      "moodTags": [
+        "exciting",
+        "fast",
+        "energetic"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "ravel_bolero",
+      "composer": {
+        "en": "Maurice Ravel",
+        "zh": "拉威尔"
+      },
+      "title": {
+        "en": "Boléro",
+        "zh": "波莱罗"
+      },
+      "audioSrc": "/audio/ravel_bolero.mp3",
+      "moodTags": [
+        "building",
+        "rhythmic",
+        "exciting"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "burgmuller_shepherdess",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "The Young Shepherdess",
+        "zh": "小牧羊女"
+      },
+      "audioSrc": "/audio/burgmuller_shepherdess.mp3",
+      "moodTags": [
+        "pastoral",
+        "gentle",
+        "countryside"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "liszt_liebestraum",
+      "composer": {
+        "en": "Franz Liszt",
+        "zh": "李斯特"
+      },
+      "title": {
+        "en": "Liebesträume (Dreams of Love)",
+        "zh": "爱之梦"
+      },
+      "audioSrc": "/audio/liszt_liebestraum.mp3",
+      "moodTags": [
+        "romantic",
+        "beautiful",
+        "dreamy"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "vivaldi_spring",
+      "composer": {
+        "en": "Antonio Vivaldi",
+        "zh": "维瓦尔第"
+      },
+      "title": {
+        "en": "Spring (Four Seasons)",
+        "zh": "春（四季）"
+      },
+      "audioSrc": "/audio/vivaldi_spring.mp3",
+      "moodTags": [
+        "joyful",
+        "bright",
+        "nature"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "handel_sarabande",
+      "composer": {
+        "en": "George Frideric Handel",
+        "zh": "亨德尔"
+      },
+      "title": {
+        "en": "Sarabande",
+        "zh": "萨拉班德舞曲"
+      },
+      "audioSrc": "/audio/handel_sarabande.mp3",
+      "moodTags": [
+        "stately",
+        "elegant",
+        "dramatic"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "pachelbel_canon",
+      "composer": {
+        "en": "Johann Pachelbel",
+        "zh": "帕赫贝尔"
+      },
+      "title": {
+        "en": "Canon in D",
+        "zh": "D大调卡农"
+      },
+      "audioSrc": "/audio/pachelbel_canon.mp3",
+      "moodTags": [
+        "beautiful",
+        "peaceful",
+        "famous"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "schubert_ave_maria",
+      "composer": {
+        "en": "Franz Schubert",
+        "zh": "舒伯特"
+      },
+      "title": {
+        "en": "Ave Maria",
+        "zh": "圣母颂"
+      },
+      "audioSrc": "/audio/schubert_ave_maria.mp3",
+      "moodTags": [
+        "peaceful",
+        "angelic",
+        "beautiful"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "schubert_serenade",
+      "composer": {
+        "en": "Franz Schubert",
+        "zh": "舒伯特"
+      },
+      "title": {
+        "en": "Serenade",
+        "zh": "小夜曲"
+      },
+      "audioSrc": "/audio/schubert_serenade.mp3",
+      "moodTags": [
+        "romantic",
+        "gentle",
+        "nighttime"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "brahms_lullaby",
+      "composer": {
+        "en": "Johannes Brahms",
+        "zh": "勃拉姆斯"
+      },
+      "title": {
+        "en": "Lullaby",
+        "zh": "摇篮曲"
+      },
+      "audioSrc": "/audio/brahms_lullaby.mp3",
+      "moodTags": [
+        "soothing",
+        "sleepy",
+        "gentle"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "brahms_waltz",
+      "composer": {
+        "en": "Johannes Brahms",
+        "zh": "勃拉姆斯"
+      },
+      "title": {
+        "en": "Hungarian Dance No. 5",
+        "zh": "匈牙利舞曲第五号"
+      },
+      "audioSrc": "/audio/brahms_waltz.mp3",
+      "moodTags": [
+        "exciting",
+        "energetic",
+        "dancing"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "dvorak_humoresque",
+      "composer": {
+        "en": "Antonín Dvořák",
+        "zh": "德沃夏克"
+      },
+      "title": {
+        "en": "Humoresque",
+        "zh": "幽默曲"
+      },
+      "audioSrc": "/audio/dvorak_humoresque.mp3",
+      "moodTags": [
+        "cheerful",
+        "playful",
+        "charming"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "dvorak_new_world",
+      "composer": {
+        "en": "Antonín Dvořák",
+        "zh": "德沃夏克"
+      },
+      "title": {
+        "en": "New World Symphony",
+        "zh": "新世界交响曲"
+      },
+      "audioSrc": "/audio/dvorak_new_world.mp3",
+      "moodTags": [
+        "majestic",
+        "emotional",
+        "famous"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "mendelssohn_spring_song",
+      "composer": {
+        "en": "Felix Mendelssohn",
+        "zh": "门德尔松"
+      },
+      "title": {
+        "en": "Spring Song",
+        "zh": "春之歌"
+      },
+      "audioSrc": "/audio/mendelssohn_spring_song.mp3",
+      "moodTags": [
+        "bright",
+        "cheerful",
+        "spring"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "mendelssohn_wedding_march",
+      "composer": {
+        "en": "Felix Mendelssohn",
+        "zh": "门德尔松"
+      },
+      "title": {
+        "en": "Wedding March",
+        "zh": "婚礼进行曲"
+      },
+      "audioSrc": "/audio/mendelssohn_wedding_march.mp3",
+      "moodTags": [
+        "triumphant",
+        "joyful",
+        "celebratory"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "haydn_serenade",
+      "composer": {
+        "en": "Joseph Haydn",
+        "zh": "海顿"
+      },
+      "title": {
+        "en": "Serenade",
+        "zh": "小夜曲"
+      },
+      "audioSrc": "/audio/haydn_serenade.mp3",
+      "moodTags": [
+        "gentle",
+        "elegant",
+        "charming"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "haydn_surprise",
+      "composer": {
+        "en": "Joseph Haydn",
+        "zh": "海顿"
+      },
+      "title": {
+        "en": "Surprise Symphony",
+        "zh": "惊愕交响曲"
+      },
+      "audioSrc": "/audio/haydn_surprise.mp3",
+      "moodTags": [
+        "playful",
+        "surprising",
+        "fun"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "elgar_salut_damour",
+      "composer": {
+        "en": "Edward Elgar",
+        "zh": "埃尔加"
+      },
+      "title": {
+        "en": "Salut d'Amour",
+        "zh": "爱的致意"
+      },
+      "audioSrc": "/audio/elgar_salut_damour.mp3",
+      "moodTags": [
+        "romantic",
+        "sweet",
+        "gentle"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "saint_saens_swan",
+      "composer": {
+        "en": "Camille Saint-Saëns",
+        "zh": "圣桑"
+      },
+      "title": {
+        "en": "The Swan",
+        "zh": "天鹅"
+      },
+      "audioSrc": "/audio/saint_saens_swan.mp3",
+      "moodTags": [
+        "graceful",
+        "peaceful",
+        "beautiful"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "massenet_meditation",
+      "composer": {
+        "en": "Jules Massenet",
+        "zh": "马斯奈"
+      },
+      "title": {
+        "en": "Meditation from Thaïs",
+        "zh": "沉思曲"
+      },
+      "audioSrc": "/audio/massenet_meditation.mp3",
+      "moodTags": [
+        "peaceful",
+        "beautiful",
+        "contemplative"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "faure_sicilienne",
+      "composer": {
+        "en": "Gabriel Fauré",
+        "zh": "福雷"
+      },
+      "title": {
+        "en": "Sicilienne",
+        "zh": "西西里舞曲"
+      },
+      "audioSrc": "/audio/faure_sicilienne.mp3",
+      "moodTags": [
+        "gentle",
+        "flowing",
+        "dreamy"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "burgmuller_farewell",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "Farewell",
+        "zh": "告别"
+      },
+      "audioSrc": "/audio/burgmuller_farewell.mp3",
+      "moodTags": [
+        "gentle",
+        "touching",
+        "emotional"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "burgmuller_styrienne",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "Styrienne",
+        "zh": "斯提里安舞曲"
+      },
+      "audioSrc": "/audio/burgmuller_styrienne.mp3",
+      "moodTags": [
+        "dancing",
+        "elegant",
+        "waltz"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "burgmuller_grieving",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "Tender Grieving",
+        "zh": "温柔的悲伤"
+      },
+      "audioSrc": "/audio/burgmuller_grieving.mp3",
+      "moodTags": [
+        "gentle",
+        "sad",
+        "thoughtful"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "strauss_blue_danube",
+      "composer": {
+        "en": "Johann Strauss II",
+        "zh": "小约翰·施特劳斯"
+      },
+      "title": {
+        "en": "The Blue Danube",
+        "zh": "蓝色多瑙河"
+      },
+      "audioSrc": "/audio/strauss_blue_danube.mp3",
+      "moodTags": [
+        "elegant",
+        "dancing",
+        "famous"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "strauss_radetzky",
+      "composer": {
+        "en": "Johann Strauss I",
+        "zh": "老约翰·施特劳斯"
+      },
+      "title": {
+        "en": "Radetzky March",
+        "zh": "拉德茨基进行曲"
+      },
+      "audioSrc": "/audio/strauss_radetzky.mp3",
+      "moodTags": [
+        "marching",
+        "triumphant",
+        "celebratory"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "verdi_la_donna",
+      "composer": {
+        "en": "Giuseppe Verdi",
+        "zh": "威尔第"
+      },
+      "title": {
+        "en": "La donna è mobile",
+        "zh": "女人善变"
+      },
+      "audioSrc": "/audio/verdi_la_donna.mp3",
+      "moodTags": [
+        "catchy",
+        "cheerful",
+        "famous"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "burgmuller_chatterbox",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "Chatterbox",
+        "zh": "唠叨者"
+      },
+      "audioSrc": "/audio/burgmuller_chatterbox.mp3",
+      "moodTags": [
+        "playful",
+        "chatty",
+        "fun"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "bizet_carmen",
+      "composer": {
+        "en": "Georges Bizet",
+        "zh": "比才"
+      },
+      "title": {
+        "en": "Carmen Prelude",
+        "zh": "卡门序曲"
+      },
+      "audioSrc": "/audio/bizet_carmen.mp3",
+      "moodTags": [
+        "exciting",
+        "dramatic",
+        "famous"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "bizet_habanera",
+      "composer": {
+        "en": "Georges Bizet",
+        "zh": "比才"
+      },
+      "title": {
+        "en": "Habanera",
+        "zh": "哈巴涅拉"
+      },
+      "audioSrc": "/audio/bizet_habanera.mp3",
+      "moodTags": [
+        "sultry",
+        "rhythmic",
+        "famous"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "wagner_ride_valkyries",
+      "composer": {
+        "en": "Richard Wagner",
+        "zh": "瓦格纳"
+      },
+      "title": {
+        "en": "Ride of the Valkyries",
+        "zh": "女武神的骑行"
+      },
+      "audioSrc": "/audio/wagner_ride_valkyries.mp3",
+      "moodTags": [
+        "powerful",
+        "exciting",
+        "dramatic"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "holst_jupiter",
+      "composer": {
+        "en": "Gustav Holst",
+        "zh": "霍尔斯特"
+      },
+      "title": {
+        "en": "Jupiter",
+        "zh": "木星"
+      },
+      "audioSrc": "/audio/holst_jupiter.mp3",
+      "moodTags": [
+        "majestic",
+        "joyful",
+        "grand"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "albinoni_adagio",
+      "composer": {
+        "en": "Tomaso Albinoni",
+        "zh": "阿尔比诺尼"
+      },
+      "title": {
+        "en": "Adagio in G Minor",
+        "zh": "G小调柔板"
+      },
+      "audioSrc": "/audio/albinoni_adagio.mp3",
+      "moodTags": [
+        "peaceful",
+        "beautiful",
+        "slow"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "burgmuller_discomfort",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "Discomfort",
+        "zh": "不安"
+      },
+      "audioSrc": "/audio/burgmuller_discomfort.mp3",
+      "moodTags": [
+        "restless",
+        "anxious",
+        "emotional"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "gounod_ave_maria",
+      "composer": {
+        "en": "Charles Gounod",
+        "zh": "古诺"
+      },
+      "title": {
+        "en": "Ave Maria",
+        "zh": "圣母颂"
+      },
+      "audioSrc": "/audio/gounod_ave_maria.mp3",
+      "moodTags": [
+        "peaceful",
+        "heavenly",
+        "beautiful"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "burgmuller_angel_voices",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "Angel Voices",
+        "zh": "天使之声"
+      },
+      "audioSrc": "/audio/burgmuller_angel_voices.mp3",
+      "moodTags": [
+        "heavenly",
+        "peaceful",
+        "beautiful"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "burgmuller_barcarolle",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "Barcarolle",
+        "zh": "船歌"
+      },
+      "audioSrc": "/audio/burgmuller_barcarolle.mp3",
+      "moodTags": [
+        "flowing",
+        "peaceful",
+        "water"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "burgmuller_return",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "The Return",
+        "zh": "归来"
+      },
+      "audioSrc": "/audio/burgmuller_return.mp3",
+      "moodTags": [
+        "joyful",
+        "excited",
+        "happy"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "burgmuller_swallow",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "The Swallow",
+        "zh": "燕子"
+      },
+      "audioSrc": "/audio/burgmuller_swallow.mp3",
+      "moodTags": [
+        "light",
+        "flying",
+        "graceful"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "khachaturian_sabre",
+      "composer": {
+        "en": "Aram Khachaturian",
+        "zh": "哈恰图良"
+      },
+      "title": {
+        "en": "Sabre Dance",
+        "zh": "马刀舞曲"
+      },
+      "audioSrc": "/audio/khachaturian_sabre.mp3",
+      "moodTags": [
+        "fast",
+        "exciting",
+        "wild"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "burgmuller_knight",
+      "composer": {
+        "en": "Friedrich Burgmüller",
+        "zh": "布格缪勒"
+      },
+      "title": {
+        "en": "The Knight Errant",
+        "zh": "游侠骑士"
+      },
+      "audioSrc": "/audio/burgmuller_knight.mp3",
+      "moodTags": [
+        "bold",
+        "adventurous",
+        "heroic"
+      ],
+      "tempo": "fast",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "high"
+    },
+    {
+      "id": "tchaikovsky_morning_prayer",
+      "composer": {
+        "en": "Pyotr Tchaikovsky",
+        "zh": "柴可夫斯基"
+      },
+      "title": {
+        "en": "Morning Prayer",
+        "zh": "晨祷"
+      },
+      "audioSrc": "/audio/tchaikovsky_morning_prayer.mp3",
+      "moodTags": [
+        "peaceful",
+        "gentle",
+        "calm"
+      ],
+      "tempo": "slow",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    },
+    {
+      "id": "rachmaninoff_prelude",
+      "composer": {
+        "en": "Sergei Rachmaninoff",
+        "zh": "拉赫玛尼诺夫"
+      },
+      "title": {
+        "en": "Prelude in C# Minor",
+        "zh": "升C小调前奏曲"
+      },
+      "audioSrc": "/audio/rachmaninoff_prelude.mp3",
+      "moodTags": [
+        "powerful",
+        "dramatic",
+        "impressive"
+      ],
+      "tempo": "medium",
+      "source": "archive.org",
+      "verified": true,
+      "confidence": "medium"
+    }
+  ]
+}

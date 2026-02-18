@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-schumann_traumerei" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F0E6F6"/>
+      <stop offset="100%" style="stop-color:#D4B8E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-schumann_traumerei)"/>
+  <circle cx="11.201646090534979" cy="83.41598079561042" r="18.551826131687243" fill="#F0E6F6" opacity="0.39296124828532236"/><ellipse cx="28.368655692729767" cy="73.77229080932784" rx="15.559220679012345" ry="10.37281378600823" fill="#D4B8E8" opacity="0.3577653463648834" transform="rotate(274.4259259259259 28.368655692729767 73.77229080932784)"/><circle cx="77.86076817558299" cy="79.9104938271605" r="10.201646090534979" fill="#D4B8E8" opacity="0.44435442386831275"/><circle cx="43.87551440329218" cy="63.065157750342934" r="17.988361625514404" fill="#B88AD4" opacity="0.3548889746227709"/><rect x="17.663280178326474" y="22.634816529492458" width="24.41280864197531" height="24.41280864197531" rx="4.882561728395062" fill="#D4B8E8" opacity="0.4396776406035665" transform="rotate(178.125 29.86968449931413 34.84122085048011)"/><circle cx="56.33710562414266" cy="48.325102880658434" r="22.25392232510288" fill="#B88AD4" opacity="0.6416216563786008"/>
+</svg>

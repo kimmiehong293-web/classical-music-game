@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-grieg_to_spring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF3E0"/>
+      <stop offset="100%" style="stop-color:#FFE0B2"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-grieg_to_spring)"/>
+  <ellipse cx="88.6" cy="54.3" rx="28.8" ry="19.2" fill="#FFE0B2" opacity="0.47" transform="rotate(74 88.6 54.3)"/><circle cx="64.5" cy="74.7" r="25.7" fill="#FFB74D" opacity="0.34"/><ellipse cx="72.1" cy="70.6" rx="39.4" ry="26.3" fill="#FFB74D" opacity="0.79" transform="rotate(339 72.1 70.6)"/><circle cx="34.4" cy="37.1" r="31.0" fill="#FFE0B2" opacity="0.56"/><rect x="11.7" y="23.6" width="25.6" height="25.6" rx="5.1" fill="#FFCC80" opacity="0.43" transform="rotate(257 24.6 36.4)"/>
+</svg>

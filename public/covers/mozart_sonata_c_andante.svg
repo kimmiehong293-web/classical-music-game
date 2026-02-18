@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-mozart_sonata_c_andante" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF5E6"/>
+      <stop offset="100%" style="stop-color:#FFE4B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-mozart_sonata_c_andante)"/>
+  <circle cx="87.58710562414267" cy="64.57510288065843" r="11.23829732510288" fill="#FFF5E6" opacity="0.7119341563786008"/><ellipse cx="78.16975308641975" cy="73.77914951989027" rx="12.520383230452676" ry="8.346922153635118" fill="#FFF5E6" opacity="0.3130551268861454" transform="rotate(22.604938271604937 78.16975308641975 73.77914951989027)"/><circle cx="19.102194787379972" cy="46.419410150891636" r="13.844907407407408" fill="#FFE4B8" opacity="0.7643561385459534"/><rect x="64.0460176611797" y="62.08339763374485" width="35.88670267489712" height="35.88670267489712" rx="7.177340534979425" fill="#FFC25C" opacity="0.7865162037037037" transform="rotate(138.8672839506173 81.98936899862827 80.02674897119341)"/><circle cx="79.91769547325103" cy="11.391289437585733" r="21.99164094650206" fill="#FFC25C" opacity="0.3039180384087791"/><ellipse cx="71.89951989026063" cy="74.34019204389574" rx="15.943479938271604" ry="10.628986625514402" fill="#FFD38A" opacity="0.5557591735253773" transform="rotate(303.64814814814815 71.89951989026063 74.34019204389574)"/>
+</svg>

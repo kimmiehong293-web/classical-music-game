@@ -1,0 +1,54 @@
+{
+  "name": "Kimmie",
+  "createdAt": "2026-02-11T20:29:44.936Z",
+  "games": [
+    {
+      "date": "2026-02-11T20:30:17.183Z",
+      "winnerId": "chopin_waltz_bminor",
+      "winnerTitle": "Waltz in B minor, Op. 69 No. 2",
+      "winnerComposer": "Frédéric Chopin",
+      "moodTags": [
+        "thoughtful",
+        "gentle",
+        "swaying"
+      ],
+      "tempo": "medium",
+      "rounds": 3
+    },
+    {
+      "date": "2026-02-18T20:22:48.769Z",
+      "winnerId": "burgmuller_gracefulness",
+      "winnerTitle": "Gracefulness (La gracieuse)",
+      "winnerComposer": "Friedrich Burgmüller",
+      "moodTags": [
+        "graceful",
+        "elegant",
+        "flowing"
+      ],
+      "tempo": "medium",
+      "rounds": 5
+    }
+  ],
+  "stats": {
+    "totalGames": 2,
+    "favoriteComposers": {
+      "Frédéric Chopin": 1,
+      "Friedrich Burgmüller": 1
+    },
+    "favoritePieces": {
+      "chopin_waltz_bminor": 1,
+      "burgmuller_gracefulness": 1
+    },
+    "moodPreferences": {
+      "thoughtful": 1,
+      "gentle": 1,
+      "swaying": 1,
+      "graceful": 1,
+      "elegant": 1,
+      "flowing": 1
+    },
+    "tempoPreferences": {
+      "medium": 2
+    }
+  }
+}

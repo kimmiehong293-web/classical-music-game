@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-beethoven_pathetique" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5E6E6"/>
+      <stop offset="100%" style="stop-color:#E8B8B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-beethoven_pathetique)"/>
+  <rect x="2.6612011316872426" y="46.17183213305898" width="22.408050411522634" height="22.408050411522634" rx="4.481610082304527" fill="#C85C5C" opacity="0.44201603223593966" transform="rotate(357.67901234567904 13.86522633744856 57.375857338820296)"/><circle cx="50.10631001371742" cy="15.695130315500686" r="12.621141975308642" fill="#D88A8A" opacity="0.7482553155006859"/><circle cx="80.89471879286694" cy="58.68518518518519" r="14.589956275720164" fill="#E8B8B8" opacity="0.606835133744856"/><circle cx="17.09465020576132" cy="14.247256515775035" r="7.619727366255144" fill="#E8B8B8" opacity="0.3865826474622771"/><circle cx="68.829561042524" cy="80.65294924554183" r="14.997492283950617" fill="#F5E6E6" opacity="0.6044731652949246"/><ellipse cx="43.2599451303155" cy="17.65534979423868" rx="11.121399176954732" ry="7.414266117969821" fill="#D88A8A" opacity="0.37007458847736624" transform="rotate(265.9737654320988 43.2599451303155 17.65534979423868)"/>
+</svg>

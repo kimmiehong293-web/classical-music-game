@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-debussy_girl_flaxen_hair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF5E6"/>
+      <stop offset="100%" style="stop-color:#FFE4B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-debussy_girl_flaxen_hair)"/>
+  <rect x="62.56258573388203" y="4.200788751714679" width="42.05864197530864" height="42.05864197530864" rx="8.411728395061727" fill="#FFE4B8" opacity="0.692108196159122" transform="rotate(74.875 83.59190672153635 25.230109739369)"/><ellipse cx="26.72599451303155" cy="75.38065843621399" rx="15.451838991769547" ry="10.30122599451303" fill="#FFC25C" opacity="0.37321887860082303" transform="rotate(82.40432098765433 26.72599451303155 75.38065843621399)"/><circle cx="58.97530864197531" cy="26.251371742112482" r="17.046424897119344" fill="#FFD38A" opacity="0.7347565157750342"/><rect x="39.14096793552812" y="18.124849965706446" width="44.86689814814815" height="44.86689814814815" rx="8.973379629629632" fill="#FFC25C" opacity="0.5714741941015089" transform="rotate(62.74074074074073 61.57441700960219 40.55829903978052)"/><circle cx="46.128257887517144" cy="55.83230452674897" r="19.344393004115226" fill="#FFD38A" opacity="0.6040509259259259"/><circle cx="65.72325102880659" cy="68.86351165980795" r="19.955182613168724" fill="#FFE4B8" opacity="0.756869427297668"/>
+</svg>

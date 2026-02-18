@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-schumann_humming_song" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF5E6"/>
+      <stop offset="100%" style="stop-color:#FFE4B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-schumann_humming_song)"/>
+  <ellipse cx="89.87002743484224" cy="18.030864197530864" rx="20.995048868312757" ry="13.996699245541839" fill="#FFF5E6" opacity="0.42219007201646086" transform="rotate(68.7746913580247 89.87002743484224 18.030864197530864)"/><circle cx="78.66255144032922" cy="17.296639231824415" r="15.552597736625513" fill="#FFE4B8" opacity="0.3084190672153635"/><circle cx="40.76783264746228" cy="38.51714677640604" r="17.7914737654321" fill="#FFD38A" opacity="0.5772355109739369"/><circle cx="76.67969821673525" cy="54.77880658436214" r="12.109825102880658" fill="#FFD38A" opacity="0.6715406378600823"/><circle cx="35.04012345679013" cy="45.09396433470508" r="12.350244341563787" fill="#FFD38A" opacity="0.4046060528120713"/><circle cx="37.08367626886145" cy="12.178669410150892" r="15.133101851851851" fill="#FFF5E6" opacity="0.571184842249657"/>
+</svg>

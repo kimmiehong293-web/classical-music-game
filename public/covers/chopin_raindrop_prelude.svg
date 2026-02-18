@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-chopin_raindrop_prelude" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF5E6"/>
+      <stop offset="100%" style="stop-color:#FFE4B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-chopin_raindrop_prelude)"/>
+  <path d="M0,20 Q25,10 50,20 T100,20" fill="none" stroke="#FFF5E6" stroke-width="8" opacity="0.6"/><path d="M0,40 Q25,30 50,40 T100,40" fill="none" stroke="#FFE4B8" stroke-width="8" opacity="0.6"/><path d="M0,60 Q25,50 50,60 T100,60" fill="none" stroke="#FFD38A" stroke-width="8" opacity="0.6"/><path d="M0,80 Q25,70 50,80 T100,80" fill="none" stroke="#FFC25C" stroke-width="8" opacity="0.6"/>
+</svg>

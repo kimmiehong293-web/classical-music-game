@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-tchaikovsky_dance_mirlitons" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E6FFF0"/>
+      <stop offset="100%" style="stop-color:#B8FFD4"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-tchaikovsky_dance_mirlitons)"/>
+  <circle cx="70.4095048527735" cy="38.34033428259057" r="36.274260437958525" fill="#8AFFB8" opacity="0.5472138888479671"/><circle cx="33.71253165403834" cy="39.45778287108168" r="19.245431010973984" fill="#8AFFB8" opacity="0.6198963012958496"/><circle cx="60.07613235728822" cy="38.17677560625341" r="26.9414943877776" fill="#E6FFF0" opacity="0.4020913828287007"/><circle cx="36.73705061646824" cy="36.682417422683265" r="25.116488950151926" fill="#8AFFB8" opacity="0.6437020533296008"/><circle cx="20.370989580056964" cy="70.71155494644961" r="33.36775063848866" fill="#B8FFD4" opacity="0.46075753358680915"/><circle cx="56.99610918890027" cy="53.9078510065697" r="31.451032890498922" fill="#B8FFD4" opacity="0.69739414515971"/><circle cx="35.30779361257772" cy="36.82101765883481" r="19.378536835572994" fill="#5CFF9C" opacity="0.6748634531873555"/>
+</svg>

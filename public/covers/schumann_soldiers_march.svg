@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-schumann_soldiers_march" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F5F5"/>
+      <stop offset="100%" style="stop-color:#E0E0E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-schumann_soldiers_march)"/>
+  <rect x="68.76498199588477" y="3.757094478737997" width="16.336291152263374" height="16.336291152263374" rx="3.267258230452675" fill="#CCCCCC" opacity="0.6232274519890261" transform="rotate(319.8179012345679 76.93312757201646 11.925240054869684)"/><circle cx="33.54458161865569" cy="55.05932784636489" r="21.321373456790123" fill="#E0E0E0" opacity="0.5428926611796983"/><circle cx="15.814471879286694" cy="27.308641975308642" r="15.859632201646091" fill="#CCCCCC" opacity="0.542676183127572"/><ellipse cx="67.940329218107" cy="49.90775034293553" rx="22.29218106995885" ry="14.861454046639233" fill="#E0E0E0" opacity="0.32473851165980794" transform="rotate(142.96141975308643 67.940329218107 49.90775034293553)"/><ellipse cx="53.378943758573385" cy="54.46159122085048" rx="13.906057098765432" ry="9.270704732510287" fill="#E0E0E0" opacity="0.7393882887517147" transform="rotate(256.41666666666663 53.378943758573385 54.46159122085048)"/><circle cx="72.6241426611797" cy="14.056584362139919" r="20.09940843621399" fill="#CCCCCC" opacity="0.7295267489711934"/>
+</svg>

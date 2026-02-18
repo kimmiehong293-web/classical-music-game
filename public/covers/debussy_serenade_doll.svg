@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-debussy_serenade_doll" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FCE4EC"/>
+      <stop offset="100%" style="stop-color:#F8BBD0"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-debussy_serenade_doll)"/>
+  <ellipse cx="67.8" cy="35.8" rx="40.0" ry="18.2" fill="#F8BBD0" opacity="0.80" transform="rotate(178 67.8 35.8)"/><ellipse cx="24.6" cy="34.4" rx="31.0" ry="28.3" fill="#E91E63" opacity="0.39" transform="rotate(84 24.6 34.4)"/><rect x="19.1" y="43.8" width="28.3" height="28.3" rx="5.7" fill="#F8BBD0" opacity="0.64" transform="rotate(77 33.3 57.9)"/><rect x="28.9" y="40.1" width="30.1" height="30.1" rx="6.0" fill="#E91E63" opacity="0.79" transform="rotate(98 44.0 55.2)"/><ellipse cx="21.9" cy="53.3" rx="18.9" ry="12.1" fill="#F8BBD0" opacity="0.43" transform="rotate(277 21.9 53.3)"/><circle cx="74.0" cy="77.9" r="30.8" fill="#E91E63" opacity="0.39"/>
+</svg>

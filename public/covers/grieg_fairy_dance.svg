@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-grieg_fairy_dance" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F0E6F5"/>
+      <stop offset="100%" style="stop-color:#DCC4E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-grieg_fairy_dance)"/>
+  <circle cx="67.38390040483263" cy="58.72101494373571" r="27.183094255988507" fill="#C8A2DB" opacity="0.6293630318920791"/><circle cx="30.539724039237296" cy="52.04787883599374" r="28.776061420033212" fill="#F0E6F5" opacity="0.6041816714271699"/><circle cx="66.7154357148193" cy="79.28106586645946" r="35.07933545554968" fill="#C8A2DB" opacity="0.5064155598883296"/><circle cx="33.73207324880772" cy="70.23231501332245" r="17.22797982955659" fill="#B480CE" opacity="0.4962070405580302"/><circle cx="51.24503458582594" cy="71.35228197403379" r="27.93958382256948" fill="#F0E6F5" opacity="0.42964328220720227"/><circle cx="34.50907056040403" cy="28.545811495136586" r="32.472224443731875" fill="#DCC4E8" opacity="0.698103442693368"/><circle cx="76.12229876836662" cy="38.88188603835077" r="22.915746966793712" fill="#DCC4E8" opacity="0.545926630731173"/>
+</svg>

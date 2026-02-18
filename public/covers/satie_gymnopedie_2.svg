@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-satie_gymnopedie_2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF5E6"/>
+      <stop offset="100%" style="stop-color:#FFE4B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-satie_gymnopedie_2)"/>
+  <ellipse cx="60.76165980795611" cy="81.10356652949245" rx="20.845871913580247" ry="13.897247942386832" fill="#FFD38A" opacity="0.7670117455418382" transform="rotate(202.97222222222223 60.76165980795611 81.10356652949245)"/><circle cx="54.82167352537723" cy="33.291152263374485" r="8.983667695473251" fill="#FFF5E6" opacity="0.5441872427983538"/><circle cx="55.7746913580247" cy="17.310013717421125" r="8.876864711934157" fill="#FFC25C" opacity="0.3212341392318244"/><circle cx="78.18861454046639" cy="89.20953360768175" r="12.145833333333334" fill="#FFC25C" opacity="0.726238854595336"/><ellipse cx="27.001714677640603" cy="79.85390946502058" rx="16.522055041152264" ry="11.014703360768175" fill="#FFE4B8" opacity="0.31321373456790125" transform="rotate(4.756172839506173 27.001714677640603 79.85390946502058)"/><circle cx="88.63374485596708" cy="39.366598079561044" r="14.181455761316872" fill="#FFF5E6" opacity="0.33987482853223594"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-grieg_waltz" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8F5E9"/>
+      <stop offset="100%" style="stop-color:#C8E6C9"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-grieg_waltz)"/>
+  <rect x="62.5" y="21.5" width="15.3" height="15.3" rx="3.1" fill="#A5D6A7" opacity="0.32" transform="rotate(208 70.2 29.2)"/><circle cx="65.9" cy="67.3" r="24.7" fill="#C8E6C9" opacity="0.53"/><circle cx="16.5" cy="62.2" r="9.6" fill="#A5D6A7" opacity="0.77"/><circle cx="87.0" cy="28.4" r="19.0" fill="#C8E6C9" opacity="0.44"/><ellipse cx="17.2" cy="16.8" rx="23.9" ry="16.0" fill="#C8E6C9" opacity="0.76" transform="rotate(124 17.2 16.8)"/>
+</svg>

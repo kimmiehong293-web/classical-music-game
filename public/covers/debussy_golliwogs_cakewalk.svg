@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-debussy_golliwogs_cakewalk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF8E1"/>
+      <stop offset="100%" style="stop-color:#FFECB3"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-debussy_golliwogs_cakewalk)"/>
+  <circle cx="57.1" cy="65.5" r="30.7" fill="#FF9800" opacity="0.74"/><ellipse cx="47.7" cy="90.0" rx="20.0" ry="19.1" fill="#FFECB3" opacity="0.31" transform="rotate(40 47.7 90.0)"/><circle cx="59.5" cy="69.2" r="11.1" fill="#FFECB3" opacity="0.71"/><rect x="62.3" y="41.3" width="31.7" height="31.7" rx="6.3" fill="#FF9800" opacity="0.66" transform="rotate(264 78.1 57.1)"/>
+</svg>

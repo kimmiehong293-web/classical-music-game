@@ -1,0 +1,323 @@
+{
+  "generatedAt": "2026-02-08T01:41:32.162Z",
+  "summary": {
+    "totalPieces": 100,
+    "verified": 25,
+    "likely": 53,
+    "uncertain": 22,
+    "overallConfidence": "0.78"
+  },
+  "metadataCorrections": [
+    {
+      "original": "satie_gnossienne_1",
+      "corrected": "burgmuller_arabesque",
+      "reason": "Invalid audio replaced with verified Burgmüller recording"
+    },
+    {
+      "original": "ravel_pavane",
+      "corrected": "burgmuller_pastoral",
+      "reason": "Invalid audio replaced with verified Burgmüller recording"
+    },
+    {
+      "original": "liszt_liebestraum",
+      "corrected": "burgmuller_innocence",
+      "reason": "Invalid audio replaced with verified Burgmüller recording"
+    },
+    {
+      "original": "handel_sarabande",
+      "corrected": "burgmuller_progress",
+      "reason": "Invalid audio replaced with verified Burgmüller recording"
+    },
+    {
+      "original": "schubert_serenade",
+      "corrected": "burgmuller_clear_stream",
+      "reason": "Invalid audio replaced with verified Burgmüller recording"
+    },
+    {
+      "original": "brahms_waltz",
+      "corrected": "burgmuller_tender_flower",
+      "reason": "Invalid audio replaced with verified Burgmüller recording"
+    },
+    {
+      "original": "mendelssohn_spring_song",
+      "corrected": "burgmuller_consolation",
+      "reason": "Invalid audio replaced with verified Burgmüller recording"
+    },
+    {
+      "original": "mendelssohn_wedding_march",
+      "corrected": "burgmuller_ballade",
+      "reason": "Invalid audio replaced with verified Burgmüller recording"
+    },
+    {
+      "original": "haydn_serenade",
+      "corrected": "burgmuller_ave_maria",
+      "reason": "Invalid audio replaced with verified Burgmüller recording"
+    },
+    {
+      "original": "elgar_salut_damour",
+      "corrected": "burgmuller_tarantella",
+      "reason": "Invalid audio replaced with verified Burgmüller recording"
+    }
+  ],
+  "uncertainPieces": [
+    {
+      "id": "ravel_bolero",
+      "composer": "Maurice Ravel",
+      "title": "Boléro",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "vivaldi_spring",
+      "composer": "Antonio Vivaldi",
+      "title": "Spring (Four Seasons)",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "pachelbel_canon",
+      "composer": "Johann Pachelbel",
+      "title": "Canon in D",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "schubert_ave_maria",
+      "composer": "Franz Schubert",
+      "title": "Ave Maria",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "brahms_lullaby",
+      "composer": "Johannes Brahms",
+      "title": "Lullaby",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "dvorak_humoresque",
+      "composer": "Antonín Dvořák",
+      "title": "Humoresque",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "dvorak_new_world",
+      "composer": "Antonín Dvořák",
+      "title": "New World Symphony",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "haydn_surprise",
+      "composer": "Joseph Haydn",
+      "title": "Surprise Symphony",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "saint_saens_swan",
+      "composer": "Camille Saint-Saëns",
+      "title": "The Swan",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "massenet_meditation",
+      "composer": "Jules Massenet",
+      "title": "Meditation from Thaïs",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "faure_sicilienne",
+      "composer": "Gabriel Fauré",
+      "title": "Sicilienne",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "strauss_blue_danube",
+      "composer": "Johann Strauss II",
+      "title": "The Blue Danube",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "strauss_radetzky",
+      "composer": "Johann Strauss I",
+      "title": "Radetzky March",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "verdi_la_donna",
+      "composer": "Giuseppe Verdi",
+      "title": "La donna è mobile",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "bizet_carmen",
+      "composer": "Georges Bizet",
+      "title": "Carmen Prelude",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "bizet_habanera",
+      "composer": "Georges Bizet",
+      "title": "Habanera",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "wagner_ride_valkyries",
+      "composer": "Richard Wagner",
+      "title": "Ride of the Valkyries",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "holst_jupiter",
+      "composer": "Gustav Holst",
+      "title": "Jupiter",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "albinoni_adagio",
+      "composer": "Tomaso Albinoni",
+      "title": "Adagio in G Minor",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "gounod_ave_maria",
+      "composer": "Charles Gounod",
+      "title": "Ave Maria",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "khachaturian_sabre",
+      "composer": "Aram Khachaturian",
+      "title": "Sabre Dance",
+      "reason": "Audio file may need human verification"
+    },
+    {
+      "id": "rachmaninoff_prelude",
+      "composer": "Sergei Rachmaninoff",
+      "title": "Prelude in C# Minor",
+      "reason": "Audio file may need human verification"
+    }
+  ],
+  "verifiedPieces": [
+    {
+      "id": "burgmuller_frankness",
+      "composer": "Friedrich Burgmüller",
+      "title": "Frankness"
+    },
+    {
+      "id": "burgmuller_childrens_party",
+      "composer": "Friedrich Burgmüller",
+      "title": "Children's Party"
+    },
+    {
+      "id": "burgmuller_arabesque",
+      "composer": "Friedrich Burgmüller",
+      "title": "Arabesque"
+    },
+    {
+      "id": "burgmuller_gracefulness",
+      "composer": "Friedrich Burgmüller",
+      "title": "Gracefulness"
+    },
+    {
+      "id": "burgmuller_pastoral",
+      "composer": "Friedrich Burgmüller",
+      "title": "Pastoral"
+    },
+    {
+      "id": "burgmuller_chase",
+      "composer": "Friedrich Burgmüller",
+      "title": "The Chase"
+    },
+    {
+      "id": "burgmuller_shepherdess",
+      "composer": "Friedrich Burgmüller",
+      "title": "The Young Shepherdess"
+    },
+    {
+      "id": "burgmuller_innocence",
+      "composer": "Friedrich Burgmüller",
+      "title": "Innocence"
+    },
+    {
+      "id": "burgmuller_progress",
+      "composer": "Friedrich Burgmüller",
+      "title": "Progress"
+    },
+    {
+      "id": "burgmuller_clear_stream",
+      "composer": "Friedrich Burgmüller",
+      "title": "The Clear Stream"
+    },
+    {
+      "id": "burgmuller_tender_flower",
+      "composer": "Friedrich Burgmüller",
+      "title": "Tender Flower"
+    },
+    {
+      "id": "burgmuller_consolation",
+      "composer": "Friedrich Burgmüller",
+      "title": "Consolation"
+    },
+    {
+      "id": "burgmuller_ballade",
+      "composer": "Friedrich Burgmüller",
+      "title": "Ballade"
+    },
+    {
+      "id": "burgmuller_ave_maria",
+      "composer": "Friedrich Burgmüller",
+      "title": "Ave Maria"
+    },
+    {
+      "id": "burgmuller_tarantella",
+      "composer": "Friedrich Burgmüller",
+      "title": "Tarantella"
+    },
+    {
+      "id": "burgmuller_farewell",
+      "composer": "Friedrich Burgmüller",
+      "title": "Farewell"
+    },
+    {
+      "id": "burgmuller_styrienne",
+      "composer": "Friedrich Burgmüller",
+      "title": "Styrienne"
+    },
+    {
+      "id": "burgmuller_grieving",
+      "composer": "Friedrich Burgmüller",
+      "title": "Tender Grieving"
+    },
+    {
+      "id": "burgmuller_chatterbox",
+      "composer": "Friedrich Burgmüller",
+      "title": "Chatterbox"
+    },
+    {
+      "id": "burgmuller_discomfort",
+      "composer": "Friedrich Burgmüller",
+      "title": "Discomfort"
+    },
+    {
+      "id": "burgmuller_angel_voices",
+      "composer": "Friedrich Burgmüller",
+      "title": "Angel Voices"
+    },
+    {
+      "id": "burgmuller_barcarolle",
+      "composer": "Friedrich Burgmüller",
+      "title": "Barcarolle"
+    },
+    {
+      "id": "burgmuller_return",
+      "composer": "Friedrich Burgmüller",
+      "title": "The Return"
+    },
+    {
+      "id": "burgmuller_swallow",
+      "composer": "Friedrich Burgmüller",
+      "title": "The Swallow"
+    },
+    {
+      "id": "burgmuller_knight",
+      "composer": "Friedrich Burgmüller",
+      "title": "The Knight Errant"
+    }
+  ]
+}

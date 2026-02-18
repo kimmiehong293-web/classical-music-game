@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-kabalevsky_scherzo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8F5E9"/>
+      <stop offset="100%" style="stop-color:#C8E6C9"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-kabalevsky_scherzo)"/>
+  <ellipse cx="59.3" cy="64.9" rx="44.3" ry="22.4" fill="#43A047" opacity="0.54" transform="rotate(280 59.3 64.9)"/><ellipse cx="83.0" cy="69.4" rx="37.8" ry="26.0" fill="#C8E6C9" opacity="0.67" transform="rotate(353 83.0 69.4)"/><ellipse cx="28.8" cy="76.6" rx="28.9" ry="15.6" fill="#43A047" opacity="0.47" transform="rotate(158 28.8 76.6)"/><rect x="34.9" y="48.3" width="26.0" height="26.0" rx="5.2" fill="#C8E6C9" opacity="0.71" transform="rotate(256 47.9 61.3)"/><ellipse cx="12.4" cy="26.6" rx="16.8" ry="27.0" fill="#43A047" opacity="0.67" transform="rotate(254 12.4 26.6)"/><circle cx="73.7" cy="48.4" r="16.0" fill="#C8E6C9" opacity="0.66"/>
+</svg>

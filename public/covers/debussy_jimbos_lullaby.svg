@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-debussy_jimbos_lullaby" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E3F2FD"/>
+      <stop offset="100%" style="stop-color:#BBDEFB"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-debussy_jimbos_lullaby)"/>
+  <ellipse cx="80.6" cy="79.6" rx="36.7" ry="23.3" fill="#2196F3" opacity="0.46" transform="rotate(336 80.6 79.6)"/><rect x="64.9" y="23.4" width="16.6" height="16.6" rx="3.3" fill="#2196F3" opacity="0.35" transform="rotate(177 73.2 31.7)"/><rect x="33.6" y="23.8" width="16.1" height="16.1" rx="3.2" fill="#2196F3" opacity="0.33" transform="rotate(117 41.7 31.9)"/><rect x="85.6" y="37.3" width="31.6" height="31.6" rx="6.3" fill="#BBDEFB" opacity="0.35" transform="rotate(351 101.4 53.1)"/><circle cx="42.8" cy="71.9" r="32.5" fill="#BBDEFB" opacity="0.36"/>
+</svg>

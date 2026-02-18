@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-schubert_serenade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F5F5"/>
+      <stop offset="100%" style="stop-color:#E0E0E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-schubert_serenade)"/>
+  <ellipse cx="63.99588477366255" cy="82.62997256515776" rx="12.802597736625515" ry="8.535065157750344" fill="#F5F5F5" opacity="0.7167524005486968" transform="rotate(230.2114197530864 63.99588477366255 82.62997256515776)"/><ellipse cx="26.10116598079561" cy="23.85048010973937" rx="15.041473765432098" ry="10.027649176954732" fill="#E0E0E0" opacity="0.4855688443072702" transform="rotate(58.66666666666667 26.10116598079561 23.85048010973937)"/><ellipse cx="62.01303155006859" cy="40.11213991769547" rx="9.35982510288066" ry="6.23988340192044" fill="#E0E0E0" opacity="0.5798739711934155" transform="rotate(153.695987654321 62.01303155006859 40.11213991769547)"/><circle cx="20.373456790123456" cy="30.42729766803841" r="9.600244341563787" fill="#CCCCCC" opacity="0.3129393861454047"/><circle cx="22.41700960219479" cy="77.51200274348422" r="12.383101851851851" fill="#F5F5F5" opacity="0.47951817558299037"/><circle cx="79.74862825788752" cy="38.89711934156379" r="20.43987911522634" fill="#B8B8B8" opacity="0.30028935185185185"/>
+</svg>

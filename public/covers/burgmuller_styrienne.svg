@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-burgmuller_styrienne" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE6EB"/>
+      <stop offset="100%" style="stop-color:#FFC4D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-burgmuller_styrienne)"/>
+  <circle cx="48.77606310013717" cy="43.06858710562415" r="20.21894290123457" fill="#FF80A6" opacity="0.707533864883402"/><ellipse cx="60.49039780521262" cy="38.09567901234568" rx="17.778034979423868" ry="11.852023319615911" fill="#FFC4D4" opacity="0.7246784979423868" transform="rotate(29.066358024691358 60.49039780521262 38.09567901234568)"/><circle cx="15.3940329218107" cy="36.805898491083674" r="18.481417181069958" fill="#FFC4D4" opacity="0.7324352709190671"/><circle cx="16.9437585733882" cy="50.804183813443075" r="10.616126543209877" fill="#FFC4D4" opacity="0.5811128257887517"/><circle cx="85.63340192043896" cy="53.17695473251029" r="8.58031121399177" fill="#FFE6EB" opacity="0.7136123971193415"/><rect x="58.88837448559671" y="11.71999314128944" width="22.43312757201646" height="22.43312757201646" rx="4.4866255144032925" fill="#FFA2BD" opacity="0.44320558984910835" transform="rotate(43.81327160493827 70.10493827160494 22.93655692729767)"/>
+</svg>

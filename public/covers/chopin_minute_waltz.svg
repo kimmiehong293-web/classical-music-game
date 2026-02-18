@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+  <defs>
+    <linearGradient id="bg-chopin_minute_waltz" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E6FFF0"/>
+      <stop offset="100%" style="stop-color:#B8FFD4"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg-chopin_minute_waltz)"/>
+  <circle cx="74.70098861030475" cy="57.62506150211899" r="29.48873539566013" fill="#8AFFB8" opacity="0.5199322863167809"/><circle cx="27.00788167126572" cy="67.49323564166502" r="35.59565491086116" fill="#B8FFD4" opacity="0.42499440581304193"/><circle cx="30.91793051301895" cy="78.82499831512416" r="37.06168833076018" fill="#B8FFD4" opacity="0.6962970797279787"/><circle cx="59.17431636448677" cy="60.56538379478121" r="16.26086183416742" fill="#5CFF9C" opacity="0.40588588382531615"/><circle cx="34.75608964051539" cy="49.91236157441781" r="18.092862281400812" fill="#8AFFB8" opacity="0.4030322352169121"/><circle cx="57.24534095137361" cy="63.07749385479225" r="38.961874429155735" fill="#8AFFB8" opacity="0.6497170367985869"/><circle cx="70.11760440882196" cy="29.563637155763594" r="31.42769376210449" fill="#B8FFD4" opacity="0.46532444678714685"/>
+</svg>
